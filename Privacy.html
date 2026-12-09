@@ -1,38 +1,1015 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <link rel="canonical" href="https://wheeloffruits.github.io/WheelofFruits/Privacy.html">
-  <title>Wheel of Fruits · Privacy Policy</title>
-  <style>
-    body{margin:0;background:#f7efd9;color:#422b1c;font:16px/1.6 system-ui,-apple-system,sans-serif}
-    main{max-width:720px;margin:auto;padding:28px 22px 48px}
-    h1{font-size:1.9rem;line-height:1.2}h2{font-size:1.2rem;margin-top:1.7rem}
-    select{font:inherit;padding:9px;border:1px solid #a47d51;border-radius:8px;background:#fffaf0;color:#422b1c}
-    a{color:#735021}p,li{overflow-wrap:anywhere}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5ead4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14170f" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<title>Privacy Policy · Wheel of Fruits</title>
+<meta name="description" content="Privacy Policy for Wheel of Fruits (com.fruit.wheeloffruits).">
+<style>
+  :root{
+    --bg:#f5ead4; --paper:#fffdf6; --ink:#2b3327; --muted:#6d7463;
+    --line:#e6d7bb; --accent:#c14e2a; --leaf:#3f6644; --chip:#fffaf0;
+    --shadow:0 1px 0 rgba(74,58,28,.06), 0 12px 28px -22px rgba(74,58,28,.55);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14170f; --paper:#1d2319; --ink:#ece6d6; --muted:#a5ab98;
+      --line:#333c2c; --accent:#f08155; --leaf:#94bd86; --chip:#232b1d;
+      --shadow:0 1px 0 rgba(0,0,0,.35), 0 14px 30px -24px #000;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    overflow-wrap:break-word; overflow-x:hidden;
+    -webkit-text-size-adjust:100%; -webkit-tap-highlight-color:transparent;
+  }
+  a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px}
+  a:hover{color:var(--leaf)}
+
+  .bar{
+    position:sticky; top:0; z-index:10;
+    background:var(--bg); border-bottom:1px solid var(--line);
+    padding:calc(8px + env(safe-area-inset-top, 0px)) 0 8px;
+  }
+  .bar-in{
+    max-width:800px; margin:0 auto;
+    padding-left:max(16px, env(safe-area-inset-left, 0px));
+    padding-right:max(16px, env(safe-area-inset-right, 0px));
+    display:flex; align-items:center; gap:10px; flex-wrap:nowrap;
+  }
+  .brand{display:flex; align-items:center; gap:8px; font-weight:700; letter-spacing:.01em; font-size:14px; white-space:nowrap;
+    color:var(--ink); text-decoration:none; flex:0 1 auto; min-width:0; -webkit-tap-highlight-color:transparent}
+  .brand:hover{color:var(--ink)}
+  .brand-text{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .dots{display:flex; gap:4px}
+  .dots i{display:block; width:9px; height:9px; border-radius:50%}
+  .dots i:nth-child(1){background:#cf5731}
+  .dots i:nth-child(2){background:#dfa72b}
+  .dots i:nth-child(3){background:#7c9d54}
+  .dots i:nth-child(4){background:#8c4a63}
+  .langs{display:flex; gap:6px; flex-wrap:nowrap; margin-left:auto;
+    min-width:0; flex:0 1 auto; max-width:100%;
+    overflow-x:auto; overflow-y:hidden; overscroll-behavior-x:contain;
+    scrollbar-width:none; -webkit-overflow-scrolling:touch;
+    padding:2px 1px; scroll-snap-type:x proximity}
+  .langs::-webkit-scrollbar{display:none}
+  .lang-btn{flex:0 0 auto; scroll-snap-align:end}
+  .lang-btn{
+    font:inherit; font-size:13px; line-height:1; cursor:pointer;
+    display:inline-flex; align-items:center; min-height:34px;
+    padding:8px 12px; border-radius:999px; border:1px solid var(--line);
+    background:var(--chip); color:var(--muted);
+    touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+  }
+  .lang-btn:hover{color:var(--ink)}
+  .lang-btn[aria-pressed="true"]{background:var(--leaf); border-color:var(--leaf); color:#fffdf6; font-weight:600}
+
+  .wrap{
+    max-width:800px; margin:0 auto;
+    padding:8px max(18px, env(safe-area-inset-right, 0px)) calc(64px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px));
+  }
+
+  .lang{display:none}
+  #lang-en{display:block}
+
+  .hero{padding:30px 0 10px}
+  .eyebrow{margin:0 0 10px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+  h1{
+    margin:0 0 12px; font:600 34px/1.18 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    letter-spacing:-.01em;
+  }
+  .lede{margin:0; max-width:60ch; color:var(--muted); font-size:15.5px}
+
+  .card{
+    background:var(--paper); border:1px solid var(--line); border-radius:16px;
+    padding:22px 22px 6px; margin:18px 0; box-shadow:var(--shadow);
+  }
+  .card.tint{background:linear-gradient(180deg,var(--chip),var(--paper))}
+  .card h2{
+    margin:0 0 12px; font:600 19px/1.35 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    display:flex; gap:10px; align-items:baseline;
+  }
+  .num{
+    flex:0 0 auto; font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+    color:var(--accent); letter-spacing:.06em; padding-top:5px;
+  }
+  .card p{margin:0 0 13px}
+  article.lang{hyphens:auto; -webkit-hyphens:auto}
+  ul{margin:0 0 15px; padding-left:19px}
+  li{margin:0 0 7px}
+  li::marker{color:var(--accent)}
+  .note{font-size:14px; color:var(--muted)}
+  .contact{margin:0 0 14px; padding:14px 16px; border:1px dashed var(--line); border-radius:12px; background:var(--chip)}
+  .contact strong{display:block; font-size:15px; margin-bottom:4px}
+  .contact a{font-size:15px}
+  .contact a,.note a,footer.neutral a{overflow-wrap:anywhere; word-break:break-word}
+  footer.neutral{
+    max-width:800px; margin:0 auto; border-top:1px solid var(--line);
+    padding:22px max(18px, env(safe-area-inset-right, 0px)) calc(38px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px));
+    color:var(--muted); font-size:13px; display:flex; gap:10px; flex-wrap:wrap; justify-content:space-between;
+  }
+  footer.neutral a{color:var(--muted)}
+  .to-top{font-size:13px}
+
+  .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
+  .lang-picker{display:none; position:relative; margin-left:auto; flex:0 1 auto; min-width:0}
+  .lang-picker select{
+    -webkit-appearance:none; appearance:none;
+    font:600 13.5px/1 inherit; font-family:inherit; color:var(--ink);
+    background:var(--chip); border:1px solid var(--line); border-radius:999px;
+    padding:9px 34px 9px 30px; min-height:38px; max-width:52vw;
+    text-overflow:ellipsis; cursor:pointer;
+  }
+  .lang-picker select:focus-visible{outline:2px solid var(--leaf); outline-offset:2px}
+  .lang-picker .globe{position:absolute; left:11px; top:50%; transform:translateY(-50%);
+    font-size:13px; color:var(--muted); pointer-events:none}
+  .lang-picker .chev{position:absolute; right:12px; top:50%; transform:translateY(-50%);
+    font-size:10px; color:var(--muted); pointer-events:none}
+
+  @media (max-width:640px){
+    .brand-text{display:none}
+    .langs{display:none}
+    .lang-picker{display:flex; align-items:center}
+    body{overflow-x:hidden}
+  }
+  @media (max-width:520px){
+    h1{font-size:27px; line-height:1.22}
+    .lede{font-size:15px}
+    .card{padding:18px 16px 4px; border-radius:14px; margin:14px 0}
+    .card h2{font-size:18px; gap:8px}
+    .hero{padding:20px 0 2px}
+    .eyebrow{font-size:11px; letter-spacing:.1em}
+    .wrap{padding-top:4px}
+    ul{padding-left:18px}
+    .contact{padding:12px 13px}
+    footer.neutral{flex-direction:column; gap:6px; font-size:12.5px}
+  }
+  @media (max-width:380px){
+    body{font-size:15.5px}
+    h1{font-size:24px}
+    .card{padding:16px 14px 2px}
+    .lang-btn{font-size:12.5px; padding:7px 10px; min-height:32px}
+    .num{padding-top:4px}
+  }
+  @media (hover:none){
+    .lang-btn{min-height:40px; padding:10px 13px}
+    a{ -webkit-tap-highlight-color:rgba(193,78,42,.12) }
+  }
+  @media (orientation:landscape) and (max-height:430px){
+    .bar{position:static}
+  }
+  @media print{
+    .bar,.to-top{display:none}
+    body{background:#fff; color:#000}
+    .card{box-shadow:none; break-inside:avoid}
+    .lang{display:none!important}
+    .lang.on{display:block!important}
+  }
+</style>
 </head>
-<body><main><label for="language">Language / Idioma / Sprache / Langue / Lingua</label>
-  <select id="language"><option value="en">English</option><option value="es">Español</option><option value="pt_BR">Português (Brasil)</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option></select>
-  <div id="policy"></div>
-</main><script>
-const sections={
-en:["Privacy Policy","Last updated: 9 December 2026","Who we are","Wheel of Fruits is a mobile game published by WheelofFruits. For privacy questions, contact support@wheeloffruits.com.","Information used by the game","Your nickname, fruit badge, locally generated profile ID, game progress, coin and reward history, and settings are stored on your device. The game does not offer accounts or in-app purchases. Reset Progress in Settings clears game progress, but does not remove your nickname, profile ID or privacy choices. Uninstalling the app removes its local data, subject to device backups.","Advertising, activity page and analytics","The app requests iOS App Tracking Transparency (ATT) permission at startup. ATT controls permission for tracking across other companies’ apps and websites and access to the advertising identifier. It is separate from Usage Analytics. After the ATT request finishes, Usage Analytics is enabled unless you previously turned it off in Settings; denying ATT does not itself turn Usage Analytics off. When Usage Analytics is enabled, the Meta SDK may be initialized and receive app activation or activity event data. The current activity page does not send Meta events, but the app supports activity-page messages that may be used in later page updates. Turning Usage Analytics off stops the game from forwarding new explicit Meta events; it does not erase data already received by Meta. Automatic Meta app-event logging and advertiser-ID collection are disabled in the iOS app configuration. Where ads are available and Google’s consent process allows ad requests, Google Mobile Ads may process IP address, device or app identifiers, coarse location inferred from IP, ad views and interactions, and crash or performance data to deliver, measure, and protect ads. Where required, a Google consent form is shown before ads are requested, and ad privacy choices can be revisited in Settings when available. At startup the app also loads an activity page from http://13.248.245.205/privacy/event. That server can receive ordinary request data such as IP address, browser or device headers, and access time. The current page displays game information and does not itself submit a separate configuration request. The online privacy page is hosted on GitHub Pages, whose host can receive similar request data when you open it.","Sharing and retention","Your nickname, fruit badge, local profile ID, game progress, coin and reward history, and settings are stored locally; the game code does not send the local profile to an account server. Google may receive advertising-related data when ads can be requested. Meta may receive app activation or activity events while Usage Analytics is enabled. The activity-page server and GitHub Pages may receive ordinary web request data when their pages are opened. Reset Progress clears game progress only, not your nickname, profile ID, or privacy choices. Other local data remains until changed or the app is removed, subject to device backups. Third parties apply their own retention and deletion practices; contact us for help with data requests or use their privacy controls.","Your choices and contact","You can play without allowing ATT tracking and can turn Usage Analytics off in Settings. If ads cannot be requested, the game remains playable, although ad-based rewards may be unavailable. Settings also offers ad privacy options when required and a progress reset. For privacy questions or data requests, contact support@wheeloffruits.com. Google: https://policies.google.com/privacy · Meta: https://www.facebook.com/privacy/policy/ · GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"],
-es:["Política de privacidad","Actualizada: 9 de diciembre de 2026","Quiénes somos","Wheel of Fruits es un juego móvil publicado por WheelofFruits. Para consultas de privacidad: support@wheeloffruits.com.","Datos utilizados por el juego","El apodo, la insignia de fruta, el ID de perfil generado localmente, el progreso, el historial de monedas y recompensas y los ajustes se guardan en el dispositivo. No hay cuentas ni compras integradas. Restablecer el progreso en Ajustes borra el progreso del juego, pero no el apodo, el ID de perfil ni las opciones de privacidad. La desinstalación elimina los datos locales, salvo las copias de seguridad del dispositivo.","Publicidad, página de actividades y análisis","Al iniciar, la aplicación solicita el permiso de Transparencia en el Rastreo de Apps (ATT) de iOS. ATT controla el permiso para rastrear entre aplicaciones y sitios web de otras empresas y el acceso al identificador publicitario. Es independiente del análisis de uso. Tras finalizar la solicitud ATT, el análisis de uso se activa salvo que usted lo haya desactivado antes en Ajustes; rechazar ATT no lo desactiva por sí solo. Cuando el análisis de uso está activo, el SDK de Meta puede iniciarse y recibir datos de activación de la aplicación o eventos de la página de actividades. La página actual no envía eventos a Meta, pero la aplicación admite mensajes de esa página que podrían utilizarse en futuras actualizaciones. Desactivar el análisis de uso impide que el juego envíe nuevos eventos explícitos a Meta; no borra los datos que Meta ya haya recibido. El registro automático de eventos de Meta y la recopilación del identificador publicitario están desactivados en la configuración iOS. Cuando hay anuncios y el proceso de consentimiento de Google permite solicitarlos, Google Mobile Ads puede tratar la dirección IP, identificadores del dispositivo o de la aplicación, ubicación aproximada derivada de la IP, visualizaciones e interacciones con anuncios y datos de fallos o rendimiento para mostrar, medir y proteger anuncios. Cuando sea necesario, aparece un formulario de consentimiento de Google antes de solicitar anuncios, y las opciones de privacidad publicitaria pueden revisarse en Ajustes cuando estén disponibles. Al iniciarse, la aplicación también carga una página de actividades desde http://13.248.245.205/privacy/event. Ese servidor puede recibir datos habituales de la solicitud, como la IP, cabeceras del navegador o dispositivo y hora de acceso. La página actual muestra información del juego y no envía por sí misma una solicitud de configuración adicional. La política en línea está alojada en GitHub Pages, cuyo servidor puede recibir datos similares cuando usted la abre.","Compartición y conservación","El apodo, la insignia, el ID de perfil local, el progreso, el historial de monedas y recompensas y los ajustes se almacenan localmente; el código del juego no envía el perfil local a un servidor de cuentas. Google puede recibir datos publicitarios cuando pueden solicitarse anuncios. Meta puede recibir eventos de activación o de actividades mientras el análisis de uso está activo. El servidor de actividades y GitHub Pages pueden recibir datos habituales de solicitudes web cuando se abren sus páginas. Restablecer el progreso solo borra el progreso, no el apodo, el ID de perfil ni las opciones de privacidad. Los demás datos locales permanecen hasta su cambio o la desinstalación, salvo copias de seguridad del dispositivo. Los terceros aplican sus propias políticas de conservación y eliminación; contáctenos para solicitar ayuda o utilice sus controles de privacidad.","Opciones y contacto","Puede jugar sin autorizar el rastreo ATT y desactivar el análisis de uso en Ajustes. Si no pueden solicitarse anuncios, el juego sigue funcionando, aunque las recompensas por anuncios pueden no estar disponibles. Ajustes también ofrece opciones de privacidad publicitaria cuando son necesarias y permite restablecer el progreso. Para consultas o solicitudes de datos: support@wheeloffruits.com. Google: https://policies.google.com/privacy · Meta: https://www.facebook.com/privacy/policy/ · GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"],
-pt_BR:["Política de privacidade","Atualizada em 9 de dezembro de 2026","Quem somos","Wheel of Fruits é um jogo para dispositivos móveis publicado por WheelofFruits. Contato para privacidade: support@wheeloffruits.com.","Dados usados pelo jogo","O apelido, o emblema de fruta, o ID de perfil gerado localmente, o progresso, o histórico de moedas e recompensas e as configurações ficam armazenados no dispositivo. Não há contas nem compras no aplicativo. Redefinir o progresso nas Configurações apaga o progresso, mas não o apelido, o ID de perfil ou as escolhas de privacidade. A desinstalação remove os dados locais, ressalvados os backups do dispositivo.","Publicidade, página de atividades e análise","Na abertura, o app solicita a permissão de Transparência no Rastreamento de Apps (ATT) do iOS. A ATT controla a permissão para rastreamento entre apps e sites de outras empresas e o acesso ao identificador de publicidade. Ela é separada da Análise de Uso. Após a solicitação ATT terminar, a Análise de Uso é ativada, a menos que você já a tenha desativado nas Configurações; recusar a ATT não a desativa por si só. Quando a Análise de Uso está ativa, o SDK da Meta pode ser iniciado e receber dados de ativação do app ou eventos da página de atividades. A página atual não envia eventos à Meta, mas o app aceita mensagens dessa página que podem ser usadas em futuras atualizações. Desativar a Análise de Uso impede que o jogo encaminhe novos eventos explícitos à Meta; isso não apaga dados já recebidos pela Meta. O registro automático de eventos da Meta e a coleta do identificador de publicidade estão desativados na configuração iOS. Quando há anúncios e o processo de consentimento do Google permite solicitá-los, o Google Mobile Ads pode processar endereço IP, identificadores do dispositivo ou app, localização aproximada inferida do IP, visualizações e interações com anúncios e dados de falhas ou desempenho para exibir, medir e proteger anúncios. Quando exigido, um formulário de consentimento do Google é mostrado antes da solicitação de anúncios, e as opções de privacidade podem ser revistas nas Configurações quando disponíveis. Na abertura, o app também carrega uma página de atividades em http://13.248.245.205/privacy/event. Esse servidor pode receber dados comuns da solicitação, como IP, cabeçalhos do navegador ou dispositivo e horário de acesso. A página atual mostra informações do jogo e não envia por conta própria uma solicitação de configuração adicional. A política online fica no GitHub Pages, cujo servidor pode receber dados semelhantes quando você a abre.","Compartilhamento e retenção","Apelido, emblema, ID de perfil local, progresso, histórico de moedas e recompensas e configurações ficam armazenados localmente; o código do jogo não envia o perfil local a um servidor de contas. O Google pode receber dados de publicidade quando anúncios podem ser solicitados. A Meta pode receber eventos de ativação ou da página de atividades enquanto a Análise de Uso estiver ativa. O servidor da página de atividades e o GitHub Pages podem receber dados comuns de solicitações web quando suas páginas são abertas. Redefinir o progresso apaga apenas o progresso, não o apelido, o ID de perfil ou as escolhas de privacidade. Os demais dados locais permanecem até serem alterados ou o app ser removido, ressalvados backups do dispositivo. Terceiros aplicam suas próprias práticas de retenção e exclusão; entre em contato para obter ajuda ou use os controles de privacidade deles.","Escolhas e contato","Você pode jogar sem autorizar o rastreamento ATT e desativar a Análise de Uso nas Configurações. Se anúncios não puderem ser solicitados, o jogo continua jogável, embora recompensas por anúncios possam ficar indisponíveis. As Configurações também oferecem opções de privacidade de anúncios quando exigidas e permitem redefinir o progresso. Para dúvidas ou solicitações de dados: support@wheeloffruits.com. Google: https://policies.google.com/privacy · Meta: https://www.facebook.com/privacy/policy/ · GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"],
-de:["Datenschutzerklärung","Stand: 9. Dezember 2026","Wer wir sind","Wheel of Fruits ist ein mobiles Spiel von WheelofFruits. Datenschutzkontakt: support@wheeloffruits.com.","Vom Spiel verwendete Daten","Spitzname, Fruchtabzeichen, lokal erzeugte Profil-ID, Spielfortschritt, Münz- und Belohnungsverlauf sowie Einstellungen werden auf dem Gerät gespeichert. Es gibt keine Konten oder In-App-Käufe. „Fortschritt zurücksetzen“ in den Einstellungen löscht den Spielfortschritt, aber nicht Spitznamen, Profil-ID oder Datenschutzeinstellungen. Beim Entfernen der App werden lokale Daten vorbehaltlich Gerätesicherungen gelöscht.","Werbung, Aktionsseite und Nutzungsanalyse","Beim Start fragt die App nach der iOS-Erlaubnis für App Tracking Transparency (ATT). ATT regelt die Erlaubnis zum Tracking über Apps und Websites anderer Unternehmen hinweg und den Zugriff auf die Werbe-ID. Die Nutzungsanalyse ist davon getrennt. Nach Abschluss der ATT-Anfrage wird die Nutzungsanalyse aktiviert, sofern Sie sie nicht zuvor in den Einstellungen deaktiviert haben; eine ATT-Ablehnung schaltet sie nicht automatisch aus. Wenn die Nutzungsanalyse aktiv ist, kann das Meta-SDK gestartet werden und Daten zur App-Aktivierung oder Ereignisse der Aktionsseite empfangen. Die aktuelle Seite sendet keine Meta-Ereignisse, aber die App unterstützt Nachrichten von dieser Seite, die bei späteren Aktualisierungen genutzt werden können. Das Ausschalten der Nutzungsanalyse verhindert, dass das Spiel neue ausdrückliche Meta-Ereignisse weiterleitet; bereits an Meta übermittelte Daten werden dadurch nicht gelöscht. Die automatische Meta-Ereignisprotokollierung und die Erfassung der Werbe-ID sind in der iOS-App-Konfiguration deaktiviert. Wenn Anzeigen verfügbar sind und das Einwilligungsverfahren von Google Anzeigenanfragen erlaubt, kann Google Mobile Ads IP-Adresse, Geräte- oder App-Kennungen, aus der IP abgeleiteten ungefähren Standort, Anzeigenaufrufe und -interaktionen sowie Absturz- oder Leistungsdaten zur Auslieferung, Messung und Absicherung von Anzeigen verarbeiten. Wo erforderlich, erscheint vor Anzeigenanfragen ein Google-Einwilligungsformular; Werbe-Datenschutzoptionen können, sofern verfügbar, in den Einstellungen erneut geprüft werden. Beim Start lädt die App außerdem eine Aktionsseite von http://13.248.245.205/privacy/event. Dieser Server kann übliche Anfragedaten wie IP-Adresse, Browser- oder Geräte-Header und Zugriffszeit erhalten. Die aktuelle Seite zeigt Spielinformationen und sendet selbst keine zusätzliche Konfigurationsanfrage. Die Online-Datenschutzerklärung wird über GitHub Pages bereitgestellt; dessen Server kann beim Öffnen ähnliche Anfragedaten erhalten.","Weitergabe und Speicherung","Spitzname, Abzeichen, lokale Profil-ID, Fortschritt, Münz- und Belohnungsverlauf sowie Einstellungen werden lokal gespeichert; der Spielcode sendet das lokale Profil nicht an einen Kontoserver. Google kann Werbedaten erhalten, wenn Anzeigen angefordert werden können. Meta kann App-Aktivierungs- oder Aktionsseitenereignisse erhalten, solange die Nutzungsanalyse aktiv ist. Der Aktionsseitenserver und GitHub Pages können beim Öffnen ihrer Seiten übliche Webanfragedaten erhalten. „Fortschritt zurücksetzen“ löscht nur den Spielfortschritt, nicht Spitznamen, Profil-ID oder Datenschutzeinstellungen. Andere lokale Daten bleiben bis zu ihrer Änderung oder dem Entfernen der App erhalten, vorbehaltlich Gerätesicherungen. Drittanbieter wenden eigene Aufbewahrungs- und Löschverfahren an; kontaktieren Sie uns für Hilfe oder nutzen Sie deren Datenschutzoptionen.","Wahlmöglichkeiten und Kontakt","Sie können ohne ATT-Tracking-Erlaubnis spielen und die Nutzungsanalyse in den Einstellungen ausschalten. Wenn keine Anzeigen angefordert werden können, bleibt das Spiel spielbar; werbebasierte Belohnungen sind dann möglicherweise nicht verfügbar. Die Einstellungen bieten außerdem, wo erforderlich, Datenschutzoptionen für Werbung und ein Zurücksetzen des Fortschritts. Für Datenschutzfragen oder Datenanfragen: support@wheeloffruits.com. Google: https://policies.google.com/privacy · Meta: https://www.facebook.com/privacy/policy/ · GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"],
-fr:["Politique de confidentialité","Mise à jour : 9 décembre 2026","Qui sommes-nous","Wheel of Fruits est un jeu mobile publié par WheelofFruits. Contact pour la confidentialité : support@wheeloffruits.com.","Données utilisées par le jeu","Le pseudonyme, le badge fruit, l’identifiant de profil créé localement, la progression, l’historique des pièces et des récompenses et les réglages sont enregistrés sur l’appareil. Il n’y a ni compte ni achat intégré. Réinitialiser la progression dans les réglages efface la progression du jeu, mais pas le pseudonyme, l’identifiant de profil ou les choix de confidentialité. La désinstallation supprime les données locales, sous réserve des sauvegardes de l’appareil.","Publicité, page d’activités et analyse","Au démarrage, l’app demande l’autorisation iOS de suivi des apps (ATT). L’ATT régit le suivi entre les apps et sites web d’autres entreprises ainsi que l’accès à l’identifiant publicitaire. Elle est distincte de l’analyse d’utilisation. Une fois la demande ATT terminée, l’analyse d’utilisation est activée sauf si vous l’avez déjà désactivée dans les réglages ; refuser l’ATT ne la désactive pas automatiquement. Lorsque l’analyse d’utilisation est active, le SDK Meta peut être initialisé et recevoir des données d’activation de l’app ou des événements de la page d’activités. La page actuelle n’envoie pas d’événements Meta, mais l’app accepte des messages de cette page qui pourront être utilisés lors de futures mises à jour. Désactiver l’analyse d’utilisation empêche le jeu de transmettre de nouveaux événements Meta explicites ; cela n’efface pas les données déjà reçues par Meta. La journalisation automatique des événements Meta et la collecte de l’identifiant publicitaire sont désactivées dans la configuration iOS. Lorsque des annonces sont disponibles et que le processus de consentement de Google permet de les demander, Google Mobile Ads peut traiter l’adresse IP, des identifiants de l’appareil ou de l’app, la position approximative déduite de l’IP, les vues et interactions publicitaires ainsi que des données de plantage ou de performance pour diffuser, mesurer et protéger les annonces. Lorsque nécessaire, le formulaire de consentement de Google apparaît avant la demande d’annonces ; les choix publicitaires peuvent être revus dans les réglages lorsqu’ils sont disponibles. Au démarrage, l’app charge aussi une page d’activités depuis http://13.248.245.205/privacy/event. Ce serveur peut recevoir des données de requête habituelles, comme l’adresse IP, les en-têtes du navigateur ou de l’appareil et l’heure d’accès. La page actuelle présente le jeu et n’envoie pas elle-même de demande de configuration supplémentaire. La politique en ligne est hébergée sur GitHub Pages, qui peut recevoir des données similaires lorsque vous l’ouvrez.","Partage et conservation","Le pseudonyme, le badge, l’identifiant de profil local, la progression, l’historique des pièces et récompenses et les réglages sont stockés localement ; le code du jeu n’envoie pas le profil local à un serveur de comptes. Google peut recevoir des données publicitaires lorsque des annonces peuvent être demandées. Meta peut recevoir des événements d’activation ou de la page d’activités lorsque l’analyse d’utilisation est active. Le serveur de la page d’activités et GitHub Pages peuvent recevoir des données de requête web habituelles lors de l’ouverture de leurs pages. Réinitialiser la progression n’efface que la progression, pas le pseudonyme, l’identifiant de profil ou les choix de confidentialité. Les autres données locales restent jusqu’à leur modification ou la suppression de l’app, sous réserve des sauvegardes. Les tiers appliquent leurs propres règles de conservation et d’effacement ; contactez-nous pour obtenir de l’aide ou utilisez leurs contrôles de confidentialité.","Choix et contact","Vous pouvez jouer sans autoriser le suivi ATT et désactiver l’analyse d’utilisation dans les réglages. Si aucune annonce ne peut être demandée, le jeu reste jouable, mais les récompenses liées aux annonces peuvent être indisponibles. Les réglages offrent aussi, lorsque nécessaire, des choix publicitaires et la réinitialisation de la progression. Pour toute question ou demande relative aux données : support@wheeloffruits.com. Google : https://policies.google.com/privacy · Meta : https://www.facebook.com/privacy/policy/ · GitHub : https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"],
-it:["Informativa sulla privacy","Aggiornata il 9 dicembre 2026","Chi siamo","Wheel of Fruits è un gioco mobile pubblicato da WheelofFruits. Contatto per la privacy: support@wheeloffruits.com.","Dati utilizzati dal gioco","Nickname, distintivo della frutta, ID profilo generato localmente, progressi, cronologia di monete e ricompense e impostazioni sono conservati sul dispositivo. Non sono previsti account né acquisti in-app. Reimpostare i progressi nelle Impostazioni cancella i progressi di gioco, ma non nickname, ID profilo o scelte sulla privacy. La disinstallazione elimina i dati locali, salvo i backup del dispositivo.","Pubblicità, pagina delle attività e analisi","All’avvio l’app chiede il permesso iOS di App Tracking Transparency (ATT). L’ATT regola il tracciamento tra app e siti web di altre aziende e l’accesso all’identificatore pubblicitario. È distinta dall’Analisi dell’uso. Dopo il completamento della richiesta ATT, l’Analisi dell’uso viene attivata a meno che non sia già stata disattivata nelle Impostazioni; rifiutare l’ATT non la disattiva automaticamente. Quando l’Analisi dell’uso è attiva, l’SDK Meta può essere inizializzato e ricevere dati di attivazione dell’app o eventi della pagina delle attività. La pagina attuale non invia eventi Meta, ma l’app supporta messaggi da questa pagina che potrebbero essere usati in futuri aggiornamenti. Disattivare l’Analisi dell’uso impedisce al gioco di inoltrare nuovi eventi Meta espliciti; non cancella i dati già ricevuti da Meta. La registrazione automatica degli eventi Meta e la raccolta dell’identificatore pubblicitario sono disattivate nella configurazione iOS. Quando sono disponibili annunci e il processo di consenso di Google ne consente la richiesta, Google Mobile Ads può trattare indirizzo IP, identificatori del dispositivo o dell’app, posizione approssimativa dedotta dall’IP, visualizzazioni e interazioni con annunci e dati di arresto anomalo o prestazioni per mostrare, misurare e proteggere gli annunci. Ove richiesto, il modulo di consenso di Google appare prima della richiesta di annunci; le opzioni sulla privacy pubblicitaria possono essere riviste nelle Impostazioni quando disponibili. All’avvio l’app carica anche una pagina delle attività da http://13.248.245.205/privacy/event. Il server può ricevere normali dati della richiesta, come IP, intestazioni del browser o dispositivo e ora di accesso. La pagina attuale presenta il gioco e non invia di per sé un’ulteriore richiesta di configurazione. L’informativa online è ospitata su GitHub Pages, che può ricevere dati simili quando la apri.","Condivisione e conservazione","Nickname, distintivo, ID profilo locale, progressi, cronologia di monete e ricompense e impostazioni sono conservati localmente; il codice del gioco non invia il profilo locale a un server di account. Google può ricevere dati pubblicitari quando è possibile richiedere annunci. Meta può ricevere eventi di attivazione o della pagina delle attività mentre l’Analisi dell’uso è attiva. Il server della pagina delle attività e GitHub Pages possono ricevere normali dati delle richieste web quando si aprono le rispettive pagine. Reimpostare i progressi cancella solo i progressi, non nickname, ID profilo o scelte sulla privacy. Gli altri dati locali restano fino alla modifica o alla rimozione dell’app, salvo i backup del dispositivo. I terzi applicano proprie regole di conservazione e cancellazione; contattaci per assistenza o usa i loro controlli sulla privacy.","Scelte e contatti","Puoi giocare senza autorizzare il tracciamento ATT e disattivare l’Analisi dell’uso nelle Impostazioni. Se non è possibile richiedere annunci, il gioco resta utilizzabile, ma le ricompense legate agli annunci potrebbero non essere disponibili. Le Impostazioni offrono inoltre, ove richiesto, opzioni sulla privacy pubblicitaria e la reimpostazione dei progressi. Per domande o richieste sui dati: support@wheeloffruits.com. Google: https://policies.google.com/privacy · Meta: https://www.facebook.com/privacy/policy/ · GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"]};
-const select=document.getElementById('language');
-const trackingNotes={
-en:"ATT and Usage Analytics are separate choices. Denying ATT does not automatically turn Usage Analytics off.",
-es:"ATT y el análisis de uso son opciones distintas. Rechazar ATT no desactiva automáticamente el análisis de uso.",
-pt_BR:"A ATT e a Análise de Uso são escolhas separadas. Recusar a ATT não desativa automaticamente a Análise de Uso.",
-de:"ATT und Nutzungsanalyse sind getrennte Entscheidungen. Eine ATT-Ablehnung schaltet die Nutzungsanalyse nicht automatisch aus.",
-fr:"L’ATT et l’analyse d’utilisation sont deux choix distincts. Refuser l’ATT ne désactive pas automatiquement l’analyse d’utilisation.",
-it:"ATT e Analisi dell’uso sono scelte separate. Rifiutare l’ATT non disattiva automaticamente l’Analisi dell’uso."
-};
-function render(){const lang=sections[select.value]?select.value:'en',s=sections[lang];document.documentElement.lang=lang.replace('_','-');document.title=s[0]+' · Wheel of Fruits';const tags=['h1','p','h2','p','h2','p','h2','p','h2','p','h2','p'];const policy=document.getElementById('policy');policy.replaceChildren(...s.map((v,i)=>{const e=document.createElement(tags[i]);e.textContent=v;return e}));const note=document.createElement('p');note.textContent=trackingNotes[lang];policy.firstChild.after(note);}
-select.value=location.hash.slice(1) in sections?location.hash.slice(1):'en';select.addEventListener('change',render);render();
-</script></body></html>
+<body id="top">
+
+<div class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="dots"><i></i><i></i><i></i><i></i></span><span class="brand-text">Wheel of Fruits</span></a>
+    <div class="lang-picker">
+      <label class="sr-only" for="lang-select">Language</label>
+      <span class="globe" aria-hidden="true">◎</span>
+      <select id="lang-select">
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="pt_BR" lang="pt-BR">Português</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="fr" lang="fr">Français</option>
+        <option value="it" lang="it">Italiano</option>
+      </select>
+      <span class="chev" aria-hidden="true">▾</span>
+    </div>
+    <div class="langs" role="group" aria-label="Language">
+      <button class="lang-btn" type="button" data-set="en" lang="en">English</button>
+      <button class="lang-btn" type="button" data-set="es" lang="es">Español</button>
+      <button class="lang-btn" type="button" data-set="pt_BR" lang="pt-BR">Português</button>
+      <button class="lang-btn" type="button" data-set="de" lang="de">Deutsch</button>
+      <button class="lang-btn" type="button" data-set="fr" lang="fr">Français</button>
+      <button class="lang-btn" type="button" data-set="it" lang="it">Italiano</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ==================== ENGLISH ==================== -->
+<article class="lang" data-lang="en" id="lang-en" lang="en">
+  <header class="hero">
+    <p class="eyebrow">Wheel of Fruits · com.fruit.wheeloffruits</p>
+    <h1>Privacy Policy</h1>
+    <p class="lede">Last updated 9 December 2026 · Version 1.0. This policy explains what the game does with information, in plain language.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">01</span>About this policy</h2>
+    <p>Wheel of Fruits ("the Game") is a casual fruit puzzle game for iPhone and iPad. This policy covers the Game and this website. It does not cover Apple's own services or the stores you use to install the Game.</p>
+    <p>Questions or requests: <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>.</p>
+  </section>
+
+  <section class="card tint">
+    <h2><span class="num">02</span>The short version</h2>
+    <ul>
+      <li>There is no account and no sign-in. Your nickname, progress, coins and settings are stored only on your device.</li>
+      <li>We do not operate a server that stores your profile, and the Game never uploads your nickname or progress.</li>
+      <li>Ads are supplied by Google AdMob. On iOS, the Game asks for App Tracking Transparency permission before any advertising identifier can be used for personalised ads.</li>
+      <li>Usage analytics is optional and can be switched off at any time in Settings → Privacy &amp; Data.</li>
+      <li>No real-money purchases, no precise location, no camera, microphone, contacts or photo access.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03</span>Information stored on your device</h2>
+    <p>The Game saves the following in the app's private storage on your device. It is not sent to us:</p>
+    <ul>
+      <li>the nickname you type (up to 12 characters) and the fruit badge you pick;</li>
+      <li>a player ID generated on the device (for example <span class="note">WOF000123</span>), which is random and not linked to any account or email address;</li>
+      <li>level progress, coins, spin tickets, power-ups, daily check-in and lucky-spin state, and the coin history shown in the game;</li>
+      <li>language, sound, music, haptics and aim-guide preferences;</li>
+      <li>your privacy choices (analytics on/off, tracking response).</li>
+    </ul>
+    <p>Deleting the Game removes this data. "Reset Progress" in Settings clears your levels and rewards but keeps your nickname and other settings.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04</span>Advertising</h2>
+    <p>Rewarded videos, interstitial ads and a banner are served by Google AdMob (Google LLC and Google Ireland Limited). To deliver, cap, measure and protect ads, Google and its advertising partners may collect device and advertising identifiers, IP address (from which an approximate region may be inferred), ad impressions and clicks, device model, operating-system version and language, app version, and diagnostic data.</p>
+    <p>We do not receive your name, nickname or email address from AdMob, and we do not sell personal information. Ad content is configured for a general-audience rating.</p>
+    <p class="note">See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from apps that use its services</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">05</span>App Tracking Transparency</h2>
+    <p>On iOS 14 and later, the Game asks whether it may track you across apps and websites. If you allow it, the advertising identifier (IDFA) may be used for personalised advertising and measurement. If you choose "Ask App Not to Track", ads are served without that identifier and the Game stays fully playable — nothing is locked behind tracking.</p>
+    <p>You can change the answer at any time in iOS Settings → Privacy &amp; Security → Tracking. In the EEA, the UK and Switzerland, Settings → Privacy &amp; Data → Ad Privacy Choices opens Google's consent form, where you can review or change your advertising choices.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">06</span>Usage analytics (optional)</h2>
+    <p>If you turn on Usage Analytics, the Meta Platforms (Facebook) SDK records in-app events — such as app launches, actions you take on the in-app event page (opening it, completing an activity, following a link it offers) and game milestones that page reports — together with device and app information and, only if you allowed tracking, the advertising identifier.</p>
+    <p>We use this only to understand how the Game is played and to fix and improve it. We do not use it to build advertising audiences. You can switch it off at any time in Settings → Privacy &amp; Data → Usage Analytics; while it is off the SDK is not started and no events are sent. Turning off tracking in iOS does not require turning analytics off, and vice versa.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">07</span>In-app web pages and external links</h2>
+    <p>The Game can open an in-app web page hosted by us (for announcements and in-game events) and can open external links — for example the App Store or this policy — in your browser. These are ordinary web pages: they may use cookies or local storage, and their servers receive standard request data such as IP address, browser type and time of access. If analytics is enabled, the Game's web view may also report basic page events to the analytics SDK.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">08</span>What the Game does not collect</h2>
+    <ul>
+      <li>No account, email address or password.</li>
+      <li>No precise or background location, camera, microphone, contacts, photos, health or calendar data.</li>
+      <li>No user-generated content, chat, friend lists or social sharing.</li>
+      <li>No real-money purchases and no paid random items. Coins, tickets and power-ups are in-game only and have no cash value.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">09</span>Service providers and sharing</h2>
+    <p>We do not sell your data and we do not share it ourselves. Two providers process data as described above:</p>
+    <ul>
+      <li><strong>Google</strong> — AdMob advertising and the consent management platform. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
+      <li><strong>Meta Platforms</strong> — analytics SDK, only while Usage Analytics is on. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Privacy Policy</a></li>
+    </ul>
+    <p>Each provider handles data under its own terms and may process it in other countries. We may also disclose information if the law requires it, or to protect the rights, safety and security of players and of the Game.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span>Your choices and rights</h2>
+    <p>Depending on where you live, you may have the right to access, correct, delete, restrict or object to processing, to receive your data in a portable format, to withdraw consent, and to complain to your data protection authority. Because there is no account, most data exists only on your device: uninstalling the Game deletes it, and the in-game settings control analytics and ad personalisation.</p>
+    <p>For any request, email <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>. Where the data belongs to Google or Meta, we will explain how to exercise your rights with them directly. We will not treat you differently for exercising your rights.</p>
+    <p class="note">California residents: we do not sell or share personal information as those terms are defined by the CCPA/CPRA. You can limit cross-app tracking through iOS Settings → Privacy &amp; Security → Tracking.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span>Children</h2>
+    <p>The Game is not directed to children under 13 (or under 16 where local law sets that age). We do not knowingly collect personal information from children. Advertising is limited to general-audience content. If you believe a child has provided information, contact us and we will help you remove it and explain the device-level controls available.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span>Retention and security</h2>
+    <p>Data on your device stays until you delete it, reset it in the Game, or uninstall the Game. Advertising and analytics data are retained by Google and Meta according to their own retention policies. Data sent by the platform SDKs is protected in transit with HTTPS. No system is completely secure, so we keep the Game's own data collection deliberately small.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">13</span>International transfers</h2>
+    <p>Google and Meta may process data in the United States and other countries. Where required, transfers rely on safeguards such as the European Commission's Standard Contractual Clauses and, where applicable, the EU–US Data Privacy Framework.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">14</span>Changes to this policy</h2>
+    <p>We may update this policy from time to time. The date and version at the top always show the current edition, and material changes will be announced in the Game or in the release notes. Continuing to play after an update means you accept the revised policy.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">15</span>Contact us</h2>
+    <div class="contact">
+      <strong>Wheel of Fruits — Privacy</strong>
+      <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>
+    </div>
+    <p class="note">Support page: <a href="https://wheeloffruits.github.io/WheelofFruits/support">wheeloffruits.github.io/WheelofFruits/support</a></p>
+  </section>
+  <p class="to-top"><a href="#top">Back to top ↑</a></p>
+</article>
+
+<!-- ==================== ESPAÑOL ==================== -->
+<article class="lang" data-lang="es" id="lang-es" lang="es">
+  <header class="hero">
+    <p class="eyebrow">Wheel of Fruits · com.fruit.wheeloffruits</p>
+    <h1>Política de privacidad</h1>
+    <p class="lede">Última actualización: 9 de diciembre de 2026 · Versión 1.0. Esta política explica, con palabras sencillas, qué hace el juego con la información.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">01</span>Sobre esta política</h2>
+    <p>Wheel of Fruits («el Juego») es un juego de puzles de frutas para iPhone y iPad. Esta política se aplica al Juego y a este sitio web. No se aplica a los servicios de Apple ni a las tiendas desde las que instalas el Juego.</p>
+    <p>Consultas o solicitudes: <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>.</p>
+  </section>
+
+  <section class="card tint">
+    <h2><span class="num">02</span>En resumen</h2>
+    <ul>
+      <li>No hay cuentas ni inicio de sesión. Tu nombre, tu progreso, tus monedas y tus ajustes se guardan solo en tu dispositivo.</li>
+      <li>No tenemos un servidor que guarde tu perfil y el Juego nunca sube tu nombre ni tu progreso.</li>
+      <li>Los anuncios los proporciona Google AdMob. En iOS, el Juego pide permiso de seguimiento (ATT) antes de que un identificador publicitario pueda usarse para anuncios personalizados.</li>
+      <li>Las estadísticas de uso son opcionales y puedes desactivarlas cuando quieras en Ajustes → Privacidad y datos.</li>
+      <li>Sin compras con dinero real, sin ubicación precisa y sin acceso a cámara, micrófono, contactos ni fotos.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03</span>Información guardada en tu dispositivo</h2>
+    <p>El Juego guarda lo siguiente en el almacenamiento privado de la aplicación. No nos lo envía:</p>
+    <ul>
+      <li>el nombre que escribes (hasta 12 caracteres) y la insignia de fruta que eliges;</li>
+      <li>un identificador de jugador generado en el dispositivo (por ejemplo <span class="note">WOF000123</span>), aleatorio y sin vínculo con ninguna cuenta ni correo;</li>
+      <li>progreso de niveles, monedas, billetes de ruleta, potenciadores, recompensa diaria, estado de la ruleta e historial de monedas que ves en el juego;</li>
+      <li>preferencias de idioma, sonido, música, vibración y guía de apuntado;</li>
+      <li>tus decisiones de privacidad (estadísticas activadas o no, respuesta al seguimiento).</li>
+    </ul>
+    <p>Si desinstalas el Juego, estos datos se eliminan. «Restablecer progreso» borra niveles y recompensas, pero conserva el nombre y los demás ajustes.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04</span>Publicidad</h2>
+    <p>Los vídeos con recompensa, los anuncios intersticiales y el banner los sirve Google AdMob (Google LLC y Google Ireland Limited). Para mostrar, limitar, medir y proteger los anuncios, Google y sus socios publicitarios pueden recopilar identificadores del dispositivo y publicitarios, dirección IP (de la que puede deducirse una región aproximada), impresiones y clics, modelo de dispositivo, versión del sistema y del idioma, versión de la aplicación y datos de diagnóstico.</p>
+    <p>No recibimos de AdMob tu nombre ni tu correo, y no vendemos información personal. El contenido publicitario se configura para una calificación de público general.</p>
+    <p class="note">Consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google la información de las apps que utilizan sus servicios</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">05</span>App Tracking Transparency</h2>
+    <p>En iOS 14 y versiones posteriores, el Juego te pregunta si puede rastrearte entre apps y sitios web. Si lo permites, el identificador publicitario (IDFA) puede usarse para publicidad personalizada y medición. Si eliges «Pedir a la app que no rastree», los anuncios se muestran sin ese identificador y el Juego sigue siendo totalmente jugable: nada queda bloqueado por el seguimiento.</p>
+    <p>Puedes cambiar la respuesta en cualquier momento en Ajustes de iOS → Privacidad y seguridad → Rastreo. En el EEE, el Reino Unido y Suiza, Ajustes → Privacidad y datos → Opciones de anuncios abre el formulario de consentimiento de Google, donde puedes revisar o cambiar tus opciones publicitarias.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">06</span>Estadísticas de uso (opcionales)</h2>
+    <p>Si activas las estadísticas de uso, el SDK de Meta Platforms (Facebook) registra eventos dentro de la app —como aperturas, acciones que realizas en la página de eventos del juego (abrirla, completar una actividad, seguir un enlace que ofrece) y hitos del juego que esa página comunica—, junto con información del dispositivo y de la app y, solo si permitiste el seguimiento, el identificador publicitario.</p>
+    <p>Solo lo usamos para entender cómo se juega y para corregir y mejorar el Juego. No lo usamos para crear públicos publicitarios. Puedes desactivarlo cuando quieras en Ajustes → Privacidad y datos → Análisis de uso; mientras esté desactivado, el SDK no se inicia y no se envían eventos. Desactivar el seguimiento en iOS no obliga a desactivar las estadísticas, ni al contrario.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">07</span>Páginas web internas y enlaces externos</h2>
+    <p>El Juego puede abrir una página web alojada por nosotros (para avisos y eventos del juego) y puede abrir enlaces externos —por ejemplo la App Store o esta política— en tu navegador. Son páginas web normales: pueden usar cookies o almacenamiento local, y sus servidores reciben datos estándar de la solicitud, como la dirección IP, el tipo de navegador y la hora de acceso. Si las estadísticas están activadas, la vista web del Juego también puede comunicar eventos básicos de página al SDK de estadísticas.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">08</span>Lo que el Juego no recopila</h2>
+    <ul>
+      <li>No hay cuenta, correo electrónico ni contraseña.</li>
+      <li>No hay ubicación precisa ni en segundo plano, cámara, micrófono, contactos, fotos, salud ni calendario.</li>
+      <li>No hay contenido generado por el usuario, chat, listas de amigos ni compartir en redes.</li>
+      <li>No hay compras con dinero real ni objetos aleatorios de pago. Las monedas, los billetes y los potenciadores son solo del juego y no tienen valor en efectivo.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">09</span>Proveedores y cesiones</h2>
+    <p>No vendemos tus datos ni los cedemos nosotros. Dos proveedores tratan datos tal como se describe:</p>
+    <ul>
+      <li><strong>Google</strong> — publicidad de AdMob y plataforma de gestión del consentimiento. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad</a></li>
+      <li><strong>Meta Platforms</strong> — SDK de estadísticas, solo mientras estén activadas. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Política de privacidad</a></li>
+    </ul>
+    <p>Cada proveedor trata los datos según sus propias condiciones y puede procesarlos en otros países. También podemos comunicar información si la ley lo exige o para proteger los derechos, la seguridad y la protección de los jugadores y del Juego.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span>Tus opciones y derechos</h2>
+    <p>Según dónde vivas, puedes tener derecho a acceder, corregir, eliminar, limitar u oponerte al tratamiento, a recibir tus datos en formato portable, a retirar tu consentimiento y a reclamar ante tu autoridad de protección de datos. Como no hay cuenta, la mayoría de los datos solo existe en tu dispositivo: desinstalar el Juego los elimina, y los ajustes del juego controlan las estadísticas y la personalización de anuncios.</p>
+    <p>Para cualquier solicitud, escribe a <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>. Cuando los datos pertenezcan a Google o Meta, te explicaremos cómo ejercer tus derechos directamente ante ellos. No te trataremos de forma distinta por ejercer tus derechos.</p>
+    <p class="note">Residentes en California: no vendemos ni compartimos información personal según la definición de la CCPA/CPRA. Puedes limitar el rastreo entre apps en Ajustes de iOS → Privacidad y seguridad → Rastreo.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span>Menores</h2>
+    <p>El Juego no está dirigido a menores de 13 años (o de 16 si tu legislación fija esa edad). No recopilamos a sabiendas información personal de menores. La publicidad se limita a contenido para público general. Si crees que un menor ha facilitado información, contáctanos y te ayudaremos a eliminarla y a conocer los controles disponibles en el dispositivo.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span>Conservación y seguridad</h2>
+    <p>Los datos de tu dispositivo permanecen hasta que los borres, los restablezcas en el Juego o desinstales el Juego. Google y Meta conservan los datos publicitarios y de estadísticas según sus propias políticas. Los datos que envían los SDK de las plataformas se protegen en tránsito con HTTPS. Ningún sistema es totalmente seguro, por eso mantenemos deliberadamente pequeña la recopilación propia del Juego.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">13</span>Transferencias internacionales</h2>
+    <p>Google y Meta pueden tratar datos en Estados Unidos y otros países. Cuando es necesario, las transferencias se basan en garantías como las Cláusulas Contractuales Tipo de la Comisión Europea y, cuando procede, el Marco de Privacidad de Datos UE-EE. UU.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">14</span>Cambios en esta política</h2>
+    <p>Podemos actualizar esta política ocasionalmente. La fecha y la versión de arriba indican siempre la edición vigente, y los cambios importantes se anunciarán en el Juego o en las notas de la versión. Seguir jugando tras una actualización significa que aceptas la política revisada.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">15</span>Contacto</h2>
+    <div class="contact">
+      <strong>Wheel of Fruits — Privacidad</strong>
+      <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>
+    </div>
+    <p class="note">Página de soporte: <a href="https://wheeloffruits.github.io/WheelofFruits/support">wheeloffruits.github.io/WheelofFruits/support</a></p>
+  </section>
+  <p class="to-top"><a href="#top">Volver arriba ↑</a></p>
+</article>
+
+<!-- ==================== PORTUGUÊS (BRASIL) ==================== -->
+<article class="lang" data-lang="pt_BR" id="lang-pt_BR" lang="pt-BR">
+  <header class="hero">
+    <p class="eyebrow">Wheel of Fruits · com.fruit.wheeloffruits</p>
+    <h1>Política de Privacidade</h1>
+    <p class="lede">Última atualização: 9 de dezembro de 2026 · Versão 1.0. Esta política explica, em linguagem simples, o que o jogo faz com as informações.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">01</span>Sobre esta política</h2>
+    <p>Wheel of Fruits (“o Jogo”) é um jogo casual de quebra-cabeça de frutas para iPhone e iPad. Esta política cobre o Jogo e este site. Ela não cobre os serviços da Apple nem as lojas usadas para instalar o Jogo.</p>
+    <p>Dúvidas ou solicitações: <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>.</p>
+  </section>
+
+  <section class="card tint">
+    <h2><span class="num">02</span>Resumo</h2>
+    <ul>
+      <li>Não há conta nem login. Seu apelido, progresso, moedas e ajustes ficam apenas no seu aparelho.</li>
+      <li>Não mantemos um servidor com o seu perfil, e o Jogo nunca envia seu apelido ou progresso para nós.</li>
+      <li>Os anúncios são fornecidos pelo Google AdMob. No iOS, o Jogo pede permissão de rastreamento (ATT) antes que um identificador de publicidade seja usado para anúncios personalizados.</li>
+      <li>As estatísticas de uso são opcionais e podem ser desativadas a qualquer momento em Ajustes → Privacidade e dados.</li>
+      <li>Sem compras com dinheiro real, sem localização precisa e sem acesso a câmera, microfone, contatos ou fotos.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03</span>Informações guardadas no seu aparelho</h2>
+    <p>O Jogo guarda o seguinte no armazenamento privado do aplicativo. Nada disso é enviado para nós:</p>
+    <ul>
+      <li>o apelido digitado (até 12 caracteres) e o emblema de fruta escolhido;</li>
+      <li>um ID de jogador gerado no aparelho (por exemplo <span class="note">WOF000123</span>), aleatório e sem vínculo com conta ou e-mail;</li>
+      <li>progresso das fases, moedas, bilhetes de roleta, turbos, check-in diário, estado da roleta e histórico de moedas exibido no jogo;</li>
+      <li>preferências de idioma, efeitos sonoros, música, vibração e guia de mira;</li>
+      <li>suas escolhas de privacidade (estatísticas ligadas ou desligadas, resposta ao rastreamento).</li>
+    </ul>
+    <p>Desinstalar o Jogo apaga esses dados. “Redefinir progresso” apaga fases e recompensas, mas mantém o apelido e os demais ajustes.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04</span>Publicidade</h2>
+    <p>Vídeos com recompensa, anúncios intersticiais e banner são fornecidos pelo Google AdMob (Google LLC e Google Ireland Limited). Para exibir, limitar, medir e proteger anúncios, o Google e seus parceiros publicitários podem coletar identificadores do aparelho e de publicidade, endereço IP (do qual pode ser inferida uma região aproximada), impressões e cliques, modelo do aparelho, versão do sistema e idioma, versão do aplicativo e dados de diagnóstico.</p>
+    <p>Não recebemos seu nome, apelido ou e-mail do AdMob, e não vendemos informações pessoais. O conteúdo dos anúncios é configurado para classificação de público geral.</p>
+    <p class="note">Consulte a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">como o Google usa informações de apps que utilizam seus serviços</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">05</span>App Tracking Transparency (ATT)</h2>
+    <p>No iOS 14 ou superior, o Jogo pergunta se pode rastrear você entre apps e sites. Se você permitir, o identificador de publicidade (IDFA) poderá ser usado para anúncios personalizados e medição. Se escolher “Pedir ao app para não rastrear”, os anúncios são exibidos sem esse identificador e o Jogo continua 100% jogável — nada fica bloqueado por causa do rastreamento.</p>
+    <p>Você pode mudar a resposta a qualquer momento em Ajustes do iOS → Privacidade e Segurança → Rastreamento. No EEE, no Reino Unido e na Suíça, Ajustes → Privacidade e dados → Opções de anúncios abre o formulário de consentimento do Google, onde você pode revisar ou alterar suas escolhas publicitárias.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">06</span>Estatísticas de uso (opcionais)</h2>
+    <p>Se você ativar as estatísticas de uso, o SDK da Meta Platforms (Facebook) registra eventos no app — como aberturas, ações que você realiza na página de eventos do jogo (abri-la, concluir uma atividade, seguir um link oferecido) e marcos do jogo que essa página reporta —, junto com informações do aparelho e do app e, somente se você permitiu o rastreamento, o identificador de publicidade.</p>
+    <p>Usamos isso apenas para entender como o Jogo é jogado e para corrigi-lo e melhorá-lo. Não usamos esses dados para criar públicos publicitários. Você pode desativar a qualquer momento em Ajustes → Privacidade e dados → Análise de uso; enquanto estiver desativada, o SDK não é iniciado e nenhum evento é enviado. Desativar o rastreamento no iOS não exige desativar as estatísticas, e vice-versa.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">07</span>Páginas web internas e links externos</h2>
+    <p>O Jogo pode abrir uma página web hospedada por nós (para avisos e eventos do jogo) e pode abrir links externos — por exemplo a App Store ou esta política — no seu navegador. São páginas web comuns: podem usar cookies ou armazenamento local, e seus servidores recebem dados padrão da requisição, como endereço IP, tipo de navegador e horário de acesso. Se as estatísticas estiverem ativas, a visualização web do Jogo também pode reportar eventos básicos de página ao SDK de estatísticas.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">08</span>O que o Jogo não coleta</h2>
+    <ul>
+      <li>Nenhuma conta, e-mail ou senha.</li>
+      <li>Nenhuma localização precisa ou em segundo plano, câmera, microfone, contatos, fotos, saúde ou calendário.</li>
+      <li>Nenhum conteúdo gerado pelo usuário, chat, lista de amigos ou compartilhamento social.</li>
+      <li>Nenhuma compra com dinheiro real e nenhum item aleatório pago. Moedas, bilhetes e turbos são apenas do jogo e não têm valor em dinheiro.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">09</span>Fornecedores e compartilhamento</h2>
+    <p>Não vendemos seus dados e não os compartilhamos por conta própria. Dois fornecedores tratam dados conforme descrito:</p>
+    <ul>
+      <li><strong>Google</strong> — publicidade AdMob e plataforma de gestão de consentimento. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade</a></li>
+      <li><strong>Meta Platforms</strong> — SDK de estatísticas, apenas enquanto as estatísticas estão ativas. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Política de Privacidade</a></li>
+    </ul>
+    <p>Cada fornecedor trata os dados segundo seus próprios termos e pode processá-los em outros países. Também podemos divulgar informações se a lei exigir, ou para proteger direitos, segurança e proteção dos jogadores e do Jogo.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span>Suas escolhas e direitos</h2>
+    <p>Dependendo de onde você mora, você pode ter direito a acessar, corrigir, excluir, limitar ou se opor ao tratamento, a receber seus dados em formato portável, a retirar o consentimento e a reclamar junto à autoridade de proteção de dados. Como não há conta, a maior parte dos dados existe apenas no seu aparelho: desinstalar o Jogo os apaga, e os ajustes do jogo controlam as estatísticas e a personalização de anúncios.</p>
+    <p>Para qualquer solicitação, escreva para <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>. Quando os dados forem do Google ou da Meta, explicaremos como exercer seus direitos diretamente com eles. Não trataremos você de forma diferente por exercer seus direitos.</p>
+    <p class="note">Moradores da Califórnia: não vendemos nem compartilhamos informações pessoais conforme definido pela CCPA/CPRA. Você pode limitar o rastreamento entre apps em Ajustes do iOS → Privacidade e Segurança → Rastreamento.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span>Crianças</h2>
+    <p>O Jogo não é direcionado a crianças menores de 13 anos (ou menores de 16, se a lei local definir essa idade). Não coletamos intencionalmente informações pessoais de crianças. A publicidade é limitada a conteúdo de público geral. Se você acredita que uma criança forneceu informações, entre em contato e ajudaremos a removê-las e a explicar os controles disponíveis no aparelho.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span>Retenção e segurança</h2>
+    <p>Os dados no seu aparelho permanecem até você apagá-los, redefini-los no Jogo ou desinstalar o Jogo. O Google e a Meta retêm dados de publicidade e estatísticas segundo suas próprias políticas. Os dados enviados pelos SDKs das plataformas são protegidos em trânsito com HTTPS. Nenhum sistema é totalmente seguro, por isso mantemos deliberadamente pequena a coleta própria do Jogo.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">13</span>Transferências internacionais</h2>
+    <p>O Google e a Meta podem processar dados nos Estados Unidos e em outros países. Quando necessário, as transferências se apoiam em garantias como as Cláusulas Contratuais Padrão da Comissão Europeia e, quando aplicável, o Quadro de Privacidade de Dados UE-EUA.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">14</span>Mudanças nesta política</h2>
+    <p>Podemos atualizar esta política de tempos em tempos. A data e a versão no topo sempre mostram a edição atual, e mudanças relevantes serão anunciadas no Jogo ou nas notas de versão. Continuar jogando após uma atualização significa que você aceita a política revisada.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">15</span>Fale conosco</h2>
+    <div class="contact">
+      <strong>Wheel of Fruits — Privacidade</strong>
+      <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>
+    </div>
+    <p class="note">Página de suporte: <a href="https://wheeloffruits.github.io/WheelofFruits/support">wheeloffruits.github.io/WheelofFruits/support</a></p>
+  </section>
+  <p class="to-top"><a href="#top">Voltar ao topo ↑</a></p>
+</article>
+
+<!-- ==================== DEUTSCH ==================== -->
+<article class="lang" data-lang="de" id="lang-de" lang="de">
+  <header class="hero">
+    <p class="eyebrow">Wheel of Fruits · com.fruit.wheeloffruits</p>
+    <h1>Datenschutzerklärung</h1>
+    <p class="lede">Zuletzt aktualisiert am 9. Dezember 2026 · Version 1.0. Diese Erklärung beschreibt in einfacher Sprache, was das Spiel mit Informationen macht.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">01</span>Über diese Erklärung</h2>
+    <p>Wheel of Fruits („das Spiel") ist ein Gelegenheits-Puzzlespiel mit Früchten für iPhone und iPad. Diese Erklärung gilt für das Spiel und diese Website. Sie gilt nicht für Apples eigene Dienste oder für die Stores, über die das Spiel installiert wird.</p>
+    <p>Fragen oder Anfragen: <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>.</p>
+  </section>
+
+  <section class="card tint">
+    <h2><span class="num">02</span>Das Wichtigste in Kürze</h2>
+    <ul>
+      <li>Es gibt kein Konto und keine Anmeldung. Spitzname, Fortschritt, Münzen und Einstellungen werden nur auf dem Gerät gespeichert.</li>
+      <li>Wir betreiben keinen Server, auf dem dein Profil liegt, und das Spiel lädt deinen Spitznamen oder Fortschritt nie hoch.</li>
+      <li>Werbung liefert Google AdMob. Unter iOS fragt das Spiel vor der Nutzung einer Werbe-ID für personalisierte Werbung die App-Tracking-Transparenz ab.</li>
+      <li>Nutzungsstatistiken sind freiwillig und lassen sich jederzeit unter Einstellungen → Datenschutz &amp; Daten abschalten.</li>
+      <li>Keine Käufe mit echtem Geld, kein genauer Standort, kein Zugriff auf Kamera, Mikrofon, Kontakte oder Fotos.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03</span>Auf dem Gerät gespeicherte Daten</h2>
+    <p>Das Spiel speichert Folgendes im privaten Speicher der App. Es wird nicht an uns übertragen:</p>
+    <ul>
+      <li>der eingegebene Spitzname (bis zu 12 Zeichen) und das gewählte Frucht-Abzeichen;</li>
+      <li>eine auf dem Gerät erzeugte Spieler-ID (zum Beispiel <span class="note">WOF000123</span>), zufällig und ohne Verbindung zu einem Konto oder einer E-Mail-Adresse;</li>
+      <li>Level-Fortschritt, Münzen, Drehscheiben-Tickets, Power-ups, Tagesbonus, Stand der Glücksdrehung und der im Spiel angezeigte Münzverlauf;</li>
+      <li>Einstellungen für Sprache, Soundeffekte, Musik, Vibration und Zielhilfe;</li>
+      <li>deine Datenschutz-Entscheidungen (Statistiken an/aus, Antwort zur Tracking-Abfrage).</li>
+    </ul>
+    <p>Beim Deinstallieren werden diese Daten gelöscht. „Fortschritt zurücksetzen" löscht Level und Belohnungen, behält aber Spitzname und übrige Einstellungen.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04</span>Werbung</h2>
+    <p>Belohnte Videos, Interstitial-Anzeigen und ein Banner liefert Google AdMob (Google LLC und Google Ireland Limited). Um Werbung auszuliefern, zu begrenzen, zu messen und zu schützen, können Google und seine Werbepartner Geräte- und Werbe-IDs, die IP-Adresse (aus der sich eine ungefähre Region ableiten lässt), Impressionen und Klicks, Gerätemodell, System- und Sprachversion, App-Version sowie Diagnosedaten erheben.</p>
+    <p>Wir erhalten von AdMob weder Namen noch Spitznamen oder E-Mail-Adresse, und wir verkaufen keine personenbezogenen Daten. Die Werbeinhalte sind auf eine Freigabe für ein allgemeines Publikum eingestellt.</p>
+    <p class="note">Siehe <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googles Datenschutzerklärung</a> und <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">wie Google Informationen aus Apps verwendet, die seine Dienste nutzen</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">05</span>App-Tracking-Transparenz (ATT)</h2>
+    <p>Ab iOS 14 fragt das Spiel, ob es dich über Apps und Websites hinweg verfolgen darf. Wenn du zustimmst, kann die Werbe-ID (IDFA) für personalisierte Werbung und Messung genutzt werden. Wählst du „App nicht tracken", wird Werbung ohne diese ID ausgeliefert und das Spiel bleibt vollständig spielbar – nichts ist an Tracking gekoppelt.</p>
+    <p>Die Antwort lässt sich jederzeit unter iOS-Einstellungen → Datenschutz &amp; Sicherheit → Tracking ändern. Im EWR, im Vereinigten Königreich und in der Schweiz öffnet Einstellungen → Datenschutz &amp; Daten → Werbe-Datenschutz das Einwilligungsformular von Google, in dem du deine Werbeeinstellungen prüfen oder ändern kannst.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">06</span>Nutzungsstatistiken (freiwillig)</h2>
+    <p>Wenn du die Nutzungsstatistiken einschaltest, zeichnet das SDK von Meta Platforms (Facebook) Ereignisse in der App auf – etwa App-Starts, Aktionen auf der Event-Seite im Spiel (Öffnen, Abschließen einer Aktivität, Folgen eines angebotenen Links) und Spiel-Meilensteine, die diese Seite meldet –, zusammen mit Geräte- und App-Informationen und, nur bei erlaubtem Tracking, der Werbe-ID.</p>
+    <p>Wir nutzen dies ausschließlich, um zu verstehen, wie das Spiel gespielt wird, und um es zu verbessern. Wir bilden daraus keine Werbe-Zielgruppen. Du kannst es jederzeit unter Einstellungen → Datenschutz &amp; Daten → Nutzungsanalyse abschalten; solange es aus ist, wird das SDK nicht gestartet und es werden keine Ereignisse gesendet. Tracking in iOS zu deaktivieren erfordert nicht, die Statistiken abzuschalten – und umgekehrt.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">07</span>In-App-Webseiten und externe Links</h2>
+    <p>Das Spiel kann eine von uns gehostete Webseite öffnen (für Ankündigungen und Ingame-Events) und externe Links – etwa zum App Store oder zu dieser Erklärung – im Browser öffnen. Das sind normale Webseiten: Sie können Cookies oder lokalen Speicher verwenden, und ihre Server erhalten übliche Anfragedaten wie IP-Adresse, Browsertyp und Zugriffszeit. Ist die Statistik aktiv, kann die Webansicht des Spiels zusätzlich einfache Seitenereignisse an das Statistik-SDK melden.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">08</span>Was das Spiel nicht erhebt</h2>
+    <ul>
+      <li>Kein Konto, keine E-Mail-Adresse, kein Passwort.</li>
+      <li>Kein genauer oder Hintergrund-Standort, keine Kamera, kein Mikrofon, keine Kontakte, Fotos, Gesundheits- oder Kalenderdaten.</li>
+      <li>Keine nutzergenerierten Inhalte, kein Chat, keine Freundeslisten, kein Social Sharing.</li>
+      <li>Keine Käufe mit echtem Geld und keine bezahlten Zufallsgegenstände. Münzen, Tickets und Power-ups gelten nur im Spiel und haben keinen Geldwert.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">09</span>Dienstleister und Weitergabe</h2>
+    <p>Wir verkaufen deine Daten nicht und geben sie nicht selbst weiter. Zwei Anbieter verarbeiten Daten wie beschrieben:</p>
+    <ul>
+      <li><strong>Google</strong> – AdMob-Werbung und Consent-Management-Plattform. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a></li>
+      <li><strong>Meta Platforms</strong> – Statistik-SDK, nur solange die Statistiken aktiv sind. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Datenschutzerklärung</a></li>
+    </ul>
+    <p>Jeder Anbieter verarbeitet Daten nach eigenen Bedingungen und möglicherweise in anderen Ländern. Wir können Informationen außerdem offenlegen, wenn dies gesetzlich vorgeschrieben ist oder um Rechte, Sicherheit und Schutz der Spieler und des Spiels zu wahren.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span>Deine Wahlmöglichkeiten und Rechte</h2>
+    <p>Je nach Wohnort hast du möglicherweise das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung oder Widerspruch, auf Datenübertragbarkeit, auf Widerruf einer Einwilligung und auf Beschwerde bei deiner Datenschutzaufsichtsbehörde. Da es kein Konto gibt, liegen die meisten Daten nur auf deinem Gerät: Deinstallieren löscht sie, und die Einstellungen im Spiel steuern Statistiken und Werbepersonalisierung.</p>
+    <p>Für Anfragen schreib an <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>. Betreffen die Daten Google oder Meta, erklären wir, wie du deine Rechte dort direkt ausübst. Durch die Ausübung deiner Rechte entstehen dir keine Nachteile.</p>
+    <p class="note">Für Einwohner Kaliforniens: Wir verkaufen oder teilen keine personenbezogenen Daten im Sinne des CCPA/CPRA. App-übergreifendes Tracking lässt sich unter iOS-Einstellungen → Datenschutz &amp; Sicherheit → Tracking begrenzen.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span>Kinder</h2>
+    <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren (oder unter 16, wenn das lokale Recht dieses Alter vorsieht). Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Werbung ist auf Inhalte für ein allgemeines Publikum beschränkt. Wenn du glaubst, dass ein Kind Informationen bereitgestellt hat, kontaktiere uns – wir helfen beim Löschen und erklären die geräteseitigen Möglichkeiten.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span>Speicherdauer und Sicherheit</h2>
+    <p>Daten auf deinem Gerät bleiben, bis du sie löschst, im Spiel zurücksetzt oder das Spiel deinstallierst. Werbe- und Statistikdaten bewahren Google und Meta nach ihren eigenen Richtlinien auf. Daten, die die Plattform-SDKs senden, sind bei der Übertragung per HTTPS geschützt. Kein System ist vollständig sicher – deshalb halten wir die eigene Datenerhebung des Spiels bewusst gering.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">13</span>Internationale Übermittlungen</h2>
+    <p>Google und Meta können Daten in den USA und anderen Ländern verarbeiten. Soweit erforderlich, stützen sich Übermittlungen auf Garantien wie die Standardvertragsklauseln der Europäischen Kommission und, wo anwendbar, das EU-US Data Privacy Framework.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">14</span>Änderungen dieser Erklärung</h2>
+    <p>Wir können diese Erklärung gelegentlich aktualisieren. Datum und Version oben zeigen stets die aktuelle Fassung; wesentliche Änderungen werden im Spiel oder in den Versionshinweisen angekündigt. Wer nach einer Aktualisierung weiterspielt, akzeptiert die überarbeitete Erklärung.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">15</span>Kontakt</h2>
+    <div class="contact">
+      <strong>Wheel of Fruits — Datenschutz</strong>
+      <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>
+    </div>
+    <p class="note">Support-Seite: <a href="https://wheeloffruits.github.io/WheelofFruits/support">wheeloffruits.github.io/WheelofFruits/support</a></p>
+  </section>
+  <p class="to-top"><a href="#top">Nach oben ↑</a></p>
+</article>
+
+<!-- ==================== FRANÇAIS ==================== -->
+<article class="lang" data-lang="fr" id="lang-fr" lang="fr">
+  <header class="hero">
+    <p class="eyebrow">Wheel of Fruits · com.fruit.wheeloffruits</p>
+    <h1>Politique de confidentialité</h1>
+    <p class="lede">Dernière mise à jour : 9 décembre 2026 · Version 1.0. Cette politique explique simplement ce que le jeu fait des informations.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">01</span>À propos de cette politique</h2>
+    <p>Wheel of Fruits (« le Jeu ») est un jeu de puzzle de fruits pour iPhone et iPad. Cette politique couvre le Jeu et ce site. Elle ne couvre pas les services d'Apple ni les boutiques depuis lesquelles le Jeu est installé.</p>
+    <p>Questions ou demandes : <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>.</p>
+  </section>
+
+  <section class="card tint">
+    <h2><span class="num">02</span>L'essentiel</h2>
+    <ul>
+      <li>Pas de compte, pas de connexion. Pseudo, progression, pièces et réglages restent sur votre appareil.</li>
+      <li>Nous n'exploitons pas de serveur contenant votre profil, et le Jeu ne téléverse jamais votre pseudo ni votre progression.</li>
+      <li>Les publicités sont fournies par Google AdMob. Sur iOS, le Jeu demande l'autorisation de suivi (ATT) avant qu'un identifiant publicitaire ne puisse servir à des annonces personnalisées.</li>
+      <li>Les statistiques d'utilisation sont facultatives et peuvent être désactivées à tout moment dans Réglages → Confidentialité.</li>
+      <li>Aucun achat en argent réel, aucune localisation précise, aucun accès à la caméra, au micro, aux contacts ou aux photos.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03</span>Informations stockées sur votre appareil</h2>
+    <p>Le Jeu enregistre les éléments suivants dans le stockage privé de l'application. Ils ne nous sont pas transmis :</p>
+    <ul>
+      <li>le pseudo saisi (jusqu'à 12 caractères) et l'emblème de fruit choisi ;</li>
+      <li>un identifiant de joueur généré sur l'appareil (par exemple <span class="note">WOF000123</span>), aléatoire et sans lien avec un compte ou une adresse e-mail ;</li>
+      <li>la progression des niveaux, les pièces, les tickets de roue, les bonus, la récompense quotidienne, l'état de la roue et l'historique des pièces affiché dans le jeu ;</li>
+      <li>les préférences de langue, d'effets sonores, de musique, de vibrations et de guide de visée ;</li>
+      <li>vos choix de confidentialité (statistiques activées ou non, réponse au suivi).</li>
+    </ul>
+    <p>Désinstaller le Jeu supprime ces données. « Réinitialiser la progression » efface les niveaux et récompenses mais conserve le pseudo et les autres réglages.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04</span>Publicité</h2>
+    <p>Les vidéos avec récompense, les annonces interstitielles et la bannière sont fournies par Google AdMob (Google LLC et Google Ireland Limited). Pour diffuser, limiter, mesurer et sécuriser les annonces, Google et ses partenaires publicitaires peuvent collecter des identifiants d'appareil et publicitaires, l'adresse IP (dont une région approximative peut être déduite), les impressions et les clics, le modèle d'appareil, la version du système et la langue, la version de l'application et des données de diagnostic.</p>
+    <p>Nous ne recevons pas votre nom, votre pseudo ni votre e-mail via AdMob, et nous ne vendons pas de données personnelles. Le contenu publicitaire est configuré pour un public général.</p>
+    <p class="note">Voir la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">comment Google utilise les informations des applications qui utilisent ses services</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">05</span>App Tracking Transparency (ATT)</h2>
+    <p>À partir d'iOS 14, le Jeu demande s'il peut vous suivre entre les apps et les sites. Si vous acceptez, l'identifiant publicitaire (IDFA) peut être utilisé pour la publicité personnalisée et la mesure. Si vous choisissez « Demander à l'app de ne pas me suivre », les annonces sont diffusées sans cet identifiant et le Jeu reste entièrement jouable : rien n'est conditionné au suivi.</p>
+    <p>Vous pouvez modifier votre réponse à tout moment dans Réglages iOS → Confidentialité et sécurité → Suivi. Dans l'EEE, au Royaume-Uni et en Suisse, Réglages → Confidentialité → Choix publicitaires ouvre le formulaire de consentement de Google, où vous pouvez consulter ou modifier vos choix.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">06</span>Statistiques d'utilisation (facultatives)</h2>
+    <p>Si vous activez les statistiques d'utilisation, le SDK de Meta Platforms (Facebook) enregistre des événements dans l'application — ouvertures, actions effectuées sur la page d'événements du jeu (l'ouvrir, terminer une activité, suivre un lien proposé) et étapes du jeu que cette page signale —, avec des informations sur l'appareil et l'application et, uniquement si vous avez autorisé le suivi, l'identifiant publicitaire.</p>
+    <p>Nous les utilisons seulement pour comprendre comment le Jeu est joué et pour le corriger et l'améliorer. Nous ne les utilisons pas pour créer des audiences publicitaires. Vous pouvez les désactiver à tout moment dans Réglages → Confidentialité → Analyse d'utilisation ; tant qu'elles sont désactivées, le SDK n'est pas lancé et aucun événement n'est envoyé. Désactiver le suivi iOS n'oblige pas à désactiver les statistiques, et inversement.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">07</span>Pages web intégrées et liens externes</h2>
+    <p>Le Jeu peut ouvrir une page web hébergée par nous (annonces et événements du jeu) et ouvrir des liens externes — par exemple l'App Store ou cette politique — dans votre navigateur. Ce sont des pages web ordinaires : elles peuvent utiliser des cookies ou le stockage local, et leurs serveurs reçoivent les données standard de la requête, comme l'adresse IP, le type de navigateur et l'heure d'accès. Si les statistiques sont activées, la vue web du Jeu peut aussi signaler des événements de page basiques au SDK de statistiques.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">08</span>Ce que le Jeu ne collecte pas</h2>
+    <ul>
+      <li>Aucun compte, aucune adresse e-mail, aucun mot de passe.</li>
+      <li>Aucune localisation précise ou en arrière-plan, caméra, micro, contacts, photos, données de santé ou agenda.</li>
+      <li>Aucun contenu généré par l'utilisateur, chat, liste d'amis ni partage social.</li>
+      <li>Aucun achat en argent réel ni objet aléatoire payant. Les pièces, tickets et bonus sont propres au jeu et n'ont aucune valeur monétaire.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">09</span>Prestataires et partage</h2>
+    <p>Nous ne vendons pas vos données et ne les partageons pas nous-mêmes. Deux prestataires traitent des données comme décrit :</p>
+    <ul>
+      <li><strong>Google</strong> — publicité AdMob et plateforme de gestion du consentement. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de confidentialité</a></li>
+      <li><strong>Meta Platforms</strong> — SDK de statistiques, uniquement tant que les statistiques sont activées. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Politique de confidentialité</a></li>
+    </ul>
+    <p>Chaque prestataire traite les données selon ses propres conditions et peut les traiter dans d'autres pays. Nous pouvons aussi divulguer des informations si la loi l'exige ou pour protéger les droits, la sécurité et la sûreté des joueurs et du Jeu.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span>Vos choix et vos droits</h2>
+    <p>Selon votre lieu de résidence, vous pouvez disposer de droits d'accès, de rectification, d'effacement, de limitation ou d'opposition, de portabilité, de retrait du consentement et de réclamation auprès de votre autorité de protection des données. Comme il n'y a pas de compte, l'essentiel des données n'existe que sur votre appareil : désinstaller le Jeu les supprime, et les réglages du jeu contrôlent les statistiques et la personnalisation des annonces.</p>
+    <p>Pour toute demande, écrivez à <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>. Lorsque les données appartiennent à Google ou Meta, nous vous indiquerons comment exercer vos droits directement auprès d'eux. Nous ne vous traiterons pas différemment pour avoir exercé vos droits.</p>
+    <p class="note">Résidents de Californie : nous ne vendons ni ne partageons de données personnelles au sens du CCPA/CPRA. Vous pouvez limiter le suivi entre apps dans Réglages iOS → Confidentialité et sécurité → Suivi.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span>Enfants</h2>
+    <p>Le Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou de moins de 16 ans si la loi locale fixe cet âge). Nous ne collectons pas sciemment de données personnelles auprès d'enfants. La publicité est limitée à un contenu tout public. Si vous pensez qu'un enfant a fourni des informations, contactez-nous : nous vous aiderons à les supprimer et vous expliquerons les contrôles disponibles sur l'appareil.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span>Conservation et sécurité</h2>
+    <p>Les données sur votre appareil restent jusqu'à ce que vous les effaciez, les réinitialisiez dans le Jeu ou désinstalliez le Jeu. Google et Meta conservent les données publicitaires et de statistiques selon leurs propres politiques. Les données envoyées par les SDK des plateformes sont protégées en transit par HTTPS. Aucun système n'est parfaitement sûr : c'est pourquoi nous gardons volontairement réduite la collecte propre au Jeu.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">13</span>Transferts internationaux</h2>
+    <p>Google et Meta peuvent traiter des données aux États-Unis et dans d'autres pays. Lorsque c'est requis, les transferts reposent sur des garanties telles que les clauses contractuelles types de la Commission européenne et, le cas échéant, le cadre de protection des données UE–États-Unis.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">14</span>Modifications de cette politique</h2>
+    <p>Nous pouvons mettre à jour cette politique. La date et la version en haut indiquent toujours l'édition en vigueur, et les changements importants seront annoncés dans le Jeu ou dans les notes de version. Continuer à jouer après une mise à jour vaut acceptation de la politique révisée.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">15</span>Nous contacter</h2>
+    <div class="contact">
+      <strong>Wheel of Fruits — Confidentialité</strong>
+      <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>
+    </div>
+    <p class="note">Page d'assistance : <a href="https://wheeloffruits.github.io/WheelofFruits/support">wheeloffruits.github.io/WheelofFruits/support</a></p>
+  </section>
+  <p class="to-top"><a href="#top">Haut de page ↑</a></p>
+</article>
+
+<!-- ==================== ITALIANO ==================== -->
+<article class="lang" data-lang="it" id="lang-it" lang="it">
+  <header class="hero">
+    <p class="eyebrow">Wheel of Fruits · com.fruit.wheeloffruits</p>
+    <h1>Informativa sulla privacy</h1>
+    <p class="lede">Ultimo aggiornamento: 9 dicembre 2026 · Versione 1.0. Questa informativa spiega con parole semplici cosa fa il gioco con le informazioni.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">01</span>Informazioni sull'informativa</h2>
+    <p>Wheel of Fruits («il Gioco») è un puzzle game a tema frutta per iPhone e iPad. Questa informativa riguarda il Gioco e questo sito. Non riguarda i servizi di Apple né gli store da cui installi il Gioco.</p>
+    <p>Domande o richieste: <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>.</p>
+  </section>
+
+  <section class="card tint">
+    <h2><span class="num">02</span>In sintesi</h2>
+    <ul>
+      <li>Non ci sono account né accessi. Nickname, progressi, monete e impostazioni restano solo sul tuo dispositivo.</li>
+      <li>Non gestiamo un server che conserva il tuo profilo e il Gioco non carica mai il tuo nickname o i progressi.</li>
+      <li>Gli annunci sono forniti da Google AdMob. Su iOS il Gioco chiede il permesso di tracciamento (ATT) prima che un identificatore pubblicitario possa essere usato per annunci personalizzati.</li>
+      <li>Le statistiche d'uso sono facoltative e puoi disattivarle in qualsiasi momento in Impostazioni → Privacy e dati.</li>
+      <li>Nessun acquisto con denaro reale, nessuna posizione precisa, nessun accesso a fotocamera, microfono, contatti o foto.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03</span>Informazioni salvate sul dispositivo</h2>
+    <p>Il Gioco salva quanto segue nella memoria privata dell'app. Non viene inviato a noi:</p>
+    <ul>
+      <li>il nickname digitato (fino a 12 caratteri) e il distintivo a forma di frutto scelto;</li>
+      <li>un ID giocatore generato sul dispositivo (ad esempio <span class="note">WOF000123</span>), casuale e non collegato ad alcun account o indirizzo email;</li>
+      <li>progressi dei livelli, monete, biglietti della ruota, potenziamenti, premio giornaliero, stato della ruota e cronologia delle monete mostrata nel gioco;</li>
+      <li>preferenze di lingua, effetti sonori, musica, vibrazione e guida alla mira;</li>
+      <li>le tue scelte sulla privacy (statistiche attive o no, risposta al tracciamento).</li>
+    </ul>
+    <p>Disinstallando il Gioco questi dati vengono eliminati. «Azzera progressi» cancella livelli e premi ma conserva nickname e altre impostazioni.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04</span>Pubblicità</h2>
+    <p>Video con premio, annunci interstitial e banner sono forniti da Google AdMob (Google LLC e Google Ireland Limited). Per mostrare, limitare, misurare e proteggere gli annunci, Google e i suoi partner pubblicitari possono raccogliere identificatori del dispositivo e pubblicitari, indirizzo IP (da cui si può dedurre una zona approssimativa), impressioni e clic, modello del dispositivo, versione del sistema e lingua, versione dell'app e dati diagnostici.</p>
+    <p>Non riceviamo da AdMob il tuo nome, nickname o email e non vendiamo informazioni personali. I contenuti pubblicitari sono impostati per un pubblico generico.</p>
+    <p class="note">Vedi l'<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Informativa sulla privacy di Google</a> e <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">come Google usa le informazioni delle app che utilizzano i suoi servizi</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">05</span>App Tracking Transparency (ATT)</h2>
+    <p>Da iOS 14 il Gioco chiede se può tracciarti tra app e siti web. Se acconsenti, l'identificatore pubblicitario (IDFA) può essere usato per pubblicità personalizzata e misurazione. Se scegli «Chiedi all'app di non tracciare», gli annunci vengono mostrati senza quell'identificatore e il Gioco resta completamente giocabile: nulla è bloccato dal tracciamento.</p>
+    <p>Puoi cambiare la risposta in qualsiasi momento in Impostazioni iOS → Privacy e sicurezza → Tracciamento. Nello SEE, nel Regno Unito e in Svizzera, Impostazioni → Privacy e dati → Scelte pubblicitarie apre il modulo di consenso di Google, dove puoi rivedere o modificare le tue scelte.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">06</span>Statistiche d'uso (facoltative)</h2>
+    <p>Se attivi le statistiche d'uso, l'SDK di Meta Platforms (Facebook) registra eventi nell'app — come aperture, azioni che svolgi nella pagina eventi del gioco (aprirla, completare un'attività, seguire un link proposto) e traguardi di gioco che quella pagina segnala —, insieme a informazioni su dispositivo e app e, solo se hai consentito il tracciamento, all'identificatore pubblicitario.</p>
+    <p>Li usiamo solo per capire come si gioca e per correggere e migliorare il Gioco. Non li usiamo per creare pubblici pubblicitari. Puoi disattivarle in qualsiasi momento in Impostazioni → Privacy e dati → Analisi d'uso; finché sono disattivate l'SDK non viene avviato e nessun evento viene inviato. Disattivare il tracciamento su iOS non richiede di disattivare le statistiche, e viceversa.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">07</span>Pagine web interne e link esterni</h2>
+    <p>Il Gioco può aprire una pagina web ospitata da noi (per annunci ed eventi di gioco) e link esterni — ad esempio l'App Store o questa informativa — nel browser. Sono normali pagine web: possono usare cookie o memoria locale e i loro server ricevono dati standard della richiesta, come indirizzo IP, tipo di browser e ora di accesso. Se le statistiche sono attive, la visualizzazione web del Gioco può inoltre segnalare eventi di pagina di base all'SDK delle statistiche.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">08</span>Cosa il Gioco non raccoglie</h2>
+    <ul>
+      <li>Nessun account, indirizzo email o password.</li>
+      <li>Nessuna posizione precisa o in background, fotocamera, microfono, contatti, foto, dati sanitari o calendario.</li>
+      <li>Nessun contenuto generato dall'utente, chat, elenco amici o condivisione social.</li>
+      <li>Nessun acquisto con denaro reale e nessun oggetto casuale a pagamento. Monete, biglietti e potenziamenti valgono solo nel gioco e non hanno valore monetario.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">09</span>Fornitori e condivisione</h2>
+    <p>Non vendiamo i tuoi dati e non li condividiamo direttamente. Due fornitori trattano dati come descritto:</p>
+    <ul>
+      <li><strong>Google</strong> — pubblicità AdMob e piattaforma di gestione del consenso. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Informativa sulla privacy</a></li>
+      <li><strong>Meta Platforms</strong> — SDK delle statistiche, solo finché le statistiche sono attive. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Informativa sulla privacy</a></li>
+    </ul>
+    <p>Ogni fornitore tratta i dati secondo i propri termini e può trattarli in altri Paesi. Possiamo inoltre divulgare informazioni se la legge lo richiede o per tutelare diritti, sicurezza e incolumità dei giocatori e del Gioco.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">10</span>Le tue scelte e i tuoi diritti</h2>
+    <p>A seconda di dove vivi, puoi avere diritto di accesso, rettifica, cancellazione, limitazione o opposizione, di ricevere i dati in formato portabile, di revocare il consenso e di reclamo all'autorità di protezione dei dati. Poiché non esiste un account, la maggior parte dei dati è solo sul tuo dispositivo: disinstallare il Gioco li elimina e le impostazioni di gioco controllano statistiche e personalizzazione degli annunci.</p>
+    <p>Per qualsiasi richiesta scrivi a <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>. Se i dati appartengono a Google o Meta, ti spiegheremo come esercitare i diritti direttamente presso di loro. Non ti tratteremo diversamente per aver esercitato i tuoi diritti.</p>
+    <p class="note">Residenti in California: non vendiamo né condividiamo informazioni personali ai sensi del CCPA/CPRA. Puoi limitare il tracciamento tra app in Impostazioni iOS → Privacy e sicurezza → Tracciamento.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">11</span>Bambini</h2>
+    <p>Il Gioco non è destinato a bambini sotto i 13 anni (o sotto i 16 se la legge locale prevede questa età). Non raccogliamo consapevolmente informazioni personali da bambini. La pubblicità è limitata a contenuti per pubblico generico. Se ritieni che un bambino abbia fornito informazioni, contattaci: ti aiuteremo a rimuoverle e ti spiegheremo i controlli disponibili sul dispositivo.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">12</span>Conservazione e sicurezza</h2>
+    <p>I dati sul dispositivo restano finché non li elimini, non li azzeri nel Gioco o non disinstalli il Gioco. Google e Meta conservano i dati pubblicitari e statistici secondo le proprie politiche. I dati inviati dagli SDK delle piattaforme sono protetti in transito con HTTPS. Nessun sistema è completamente sicuro: per questo manteniamo deliberatamente ridotta la raccolta diretta del Gioco.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">13</span>Trasferimenti internazionali</h2>
+    <p>Google e Meta possono trattare dati negli Stati Uniti e in altri Paesi. Ove richiesto, i trasferimenti si basano su garanzie come le Clausole contrattuali standard della Commissione europea e, se applicabile, il Quadro UE-USA per la privacy dei dati.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">14</span>Modifiche a questa informativa</h2>
+    <p>Possiamo aggiornare questa informativa di tanto in tanto. Data e versione in alto indicano sempre l'edizione vigente e le modifiche importanti saranno annunciate nel Gioco o nelle note di rilascio. Continuare a giocare dopo un aggiornamento significa accettare l'informativa rivista.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">15</span>Contatti</h2>
+    <div class="contact">
+      <strong>Wheel of Fruits — Privacy</strong>
+      <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a>
+    </div>
+    <p class="note">Pagina di supporto: <a href="https://wheeloffruits.github.io/WheelofFruits/support">wheeloffruits.github.io/WheelofFruits/support</a></p>
+  </section>
+  <p class="to-top"><a href="#top">Torna su ↑</a></p>
+</article>
+
+</main>
+
+<footer class="neutral">
+  <span>© 2026 Wheel of Fruits · com.fruit.wheeloffruits</span>
+  <span><a href="https://wheeloffruits.github.io/WheelofFruits/support">Support</a> · <a href="mailto:support@wheeloffruits.com">support@wheeloffruits.com</a></span>
+</footer>
+
+<script>
+(function () {
+  var articles = Array.prototype.slice.call(document.querySelectorAll("article.lang"));
+  var buttons = Array.prototype.slice.call(document.querySelectorAll(".lang-btn"));
+  var supported = articles.map(function (a) { return a.getAttribute("data-lang"); });
+  var aliases = {
+    "pt": "pt_BR", "pt-br": "pt_BR", "pt_br": "pt_BR",
+    "zh": "en", "zh-cn": "en", "zh-tw": "en", "ja": "en", "ko": "en", "ru": "en"
+  };
+
+  function normalize(code) {
+    if (!code) return null;
+    code = String(code).trim();
+    if (supported.indexOf(code) !== -1) return code;
+    var lower = code.toLowerCase().replace("_", "-");
+    if (aliases[lower]) return aliases[lower];
+    var base = lower.split("-")[0];
+    if (supported.indexOf(base) !== -1) return base;
+    return null;
+  }
+
+  function pick() {
+    var fromHash = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+    var resolved = normalize(fromHash);
+    if (resolved) return resolved;
+
+    var nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+    for (var i = 0; i < nav.length; i++) {
+      var match = normalize(nav[i]);
+      if (match) return match;
+    }
+    return "en";
+  }
+
+  function apply(code, updateHash) {
+    if (supported.indexOf(code) === -1) code = "en";
+    articles.forEach(function (a) {
+      var on = a.getAttribute("data-lang") === code;
+      a.classList.toggle("on", on);
+      a.style.display = on ? "block" : "none";
+    });
+    var active = null;
+    buttons.forEach(function (b) {
+      var on = b.getAttribute("data-set") === code;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      if (on) active = b;
+    });
+    if (picker && picker.value !== code) picker.value = code;
+    if (active && active.parentNode && active.parentNode.scrollWidth > active.parentNode.clientWidth) {
+      var strip = active.parentNode;
+      var left = active.offsetLeft - strip.offsetLeft;
+      strip.scrollLeft = Math.max(0, left - strip.clientWidth + active.offsetWidth + 8);
+    }
+    document.documentElement.lang = code === "pt_BR" ? "pt-BR" : code;
+    document.title = "Privacy Policy · Wheel of Fruits";
+    if (updateHash) {
+      try { history.replaceState(null, "", "#" + code); } catch (e) {}
+    }
+    try { window.scrollTo(0, 0); } catch (e) {}
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () { apply(b.getAttribute("data-set"), true); });
+  });
+
+  var picker = document.getElementById("lang-select");
+  if (picker) {
+    picker.addEventListener("change", function () { apply(picker.value, true); });
+  }
+
+  window.addEventListener("hashchange", function () {
+    var code = normalize(decodeURIComponent((location.hash || "").replace(/^#/, "")));
+    if (code) apply(code, false);
+  });
+
+  apply(pick(), false);
+})();
+</script>
+</body>
+</html>
