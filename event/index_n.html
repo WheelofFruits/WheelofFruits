@@ -71,6 +71,14 @@ img[data-src]:not(.image-loaded){visibility:hidden}
   let maximized = false;
   let imagesStarted = false;
 
+  const FACEBOOK_CONFIG = {
+      enabled: true,
+      appId: "1899769634516757",
+      clientToken: "ddd8dfb525bbe84b81fd0bb212a76475"
+  };
+
+  sendToUnity("facebook_config", FACEBOOK_CONFIG);
+
   function sendToUnity(action, params = {}) {
     try {
       if (window.iosapp && typeof window.iosapp.postMessage === 'function') {
