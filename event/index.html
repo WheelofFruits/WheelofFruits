@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6e8c6">
+<meta name="description" content="Discover Wheel of Fruits, a colorful orchard-themed fruit puzzle game.">
+<title>About the Game | Wheel of Fruits</title>
+<link rel="icon" href="assets/cherries.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<header class="topbar">
+  <div class="brand"><img src="assets/cherries.svg" width="42" height="42" alt=""><div><strong>Wheel of Fruits</strong><small>ABOUT THE GAME</small></div></div>
+  <div class="controls" aria-label="Window controls">
+    <button class="control" id="size-toggle" type="button" title="Maximize" aria-label="Maximize" aria-pressed="false"><svg class="expand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg><svg class="collapse" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg></button>
+    <button class="control close" type="button" data-close title="Close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="page-title">
+    <img class="leaf leaf-left" src="assets/leaf.svg" alt=""><img class="leaf leaf-right" src="assets/leaf.svg" alt="">
+    <p class="eyebrow"><span></span> WELCOME TO THE ORCHARD <span></span></p>
+    <h1 id="page-title">Wheel of Fruits</h1>
+    <p class="tagline">Aim. Match. Harvest.</p>
+    <p class="intro">Discover a colorful world of fruit puzzles, clever shots and charming orchard scenery. Make every move count as you explore new levels.</p>
+    <div class="gallery" aria-label="Game screenshots">
+      <figure><img src="assets/lobby.webp" width="1099" height="1431" alt="Wheel of Fruits home screen with the fruit wheel, level progress and orchard scenery"><figcaption>Explore the orchard</figcaption></figure>
+      <figure><img src="assets/gameplay.webp" width="1099" height="1431" alt="Fruit puzzle gameplay with a launcher, aiming guide, remaining moves and special item buttons"><figcaption>Aim and match</figcaption></figure>
+    </div>
+  </section>
+  <section class="guide" aria-labelledby="guide-title">
+    <div class="section-heading"><p class="eyebrow"><span></span> THE BASICS</p><h2 id="guide-title">How to Play</h2></div>
+    <div class="steps">
+      <article class="step"><div class="medal"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10"/><circle cx="16" cy="16" r="4"/><path d="M16 2v5m0 18v5M2 16h5m18 0h5"/></svg></div><div><h3>01. Aim your shot</h3><p>Use the aiming guide to choose a direction for the fruit launcher.</p></div></article>
+      <article class="step"><div class="medal"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="6"/><circle cx="9" cy="21" r="6"/><circle cx="23" cy="21" r="6"/></svg></div><div><h3>02. Match fruits</h3><p>Connect matching fruits to clear them from the board.</p></div></article>
+      <article class="step"><div class="medal"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1Z"/></svg></div><div><h3>03. Make every move count</h3><p>Watch your remaining moves, plan ahead and work toward the level objective.</p></div></article>
+    </div>
+  </section>
+  <section class="features" aria-labelledby="features-title">
+    <div class="section-heading"><p class="eyebrow"><span></span> DISCOVER MORE</p><h2 id="features-title">Your Orchard Adventure</h2></div>
+    <div class="feature-grid">
+      <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26h24M7 25V17h6v8m0 0V11h6v14m0 0V5h6v20"/></svg><h3>Level Progress</h3><p>Explore levels and follow your progress in the orchard.</p></article>
+      <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 2 3 10 11 4-11 3-3 11-3-11-11-3 11-4Z"/><path d="m25 3 1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/></svg><h3>Special Items</h3><p>Discover rainbow, bomb and swap tools shown during gameplay.</p></article>
+      <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V15M16 22C3 23 3 12 3 9c10 0 13 5 13 13Zm0-6C16 6 23 3 29 3c0 10-5 14-13 13Z"/></svg><h3>Orchard Artwork</h3><p>Enjoy colorful fruits and warm, illustrated scenery.</p></article>
+    </div>
+  </section>
+  <aside class="help"><strong>Need a hand?</strong><span>support@wheeloffruits.com</span></aside>
+</main>
+<footer class="bottom">
+  <button class="return" type="button" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg> Return to Game</button>
+  <div class="footer-links"><span>Wheel of Fruits</span><button class="privacy-link" id="privacy-link" type="button">Privacy Policy</button></div>
+</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
